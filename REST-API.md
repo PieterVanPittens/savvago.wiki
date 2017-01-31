@@ -16,5 +16,8 @@ https://github.com/PieterVanPittens/savvago/blob/master/docs/swagger.yaml
 The json file can the be viewed in the [Swagger UI](http://swagger.io/swagger-ui/)
 
 ## Authentication
+how to get token
+
+how to refresh token
 
 ## Examples
