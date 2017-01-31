@@ -8,7 +8,7 @@ The lifecycle of a course consists of two status:
 
 * a new course is in status **unpublished**
 * a published course can be set back to **unpublished**
-* only visible for teacher and students that already enrolled to the course (when it was still published)
+* only visible for [Teacher](Users) and students that already enrolled to the course (when it was still published)
 
 
 ### published
