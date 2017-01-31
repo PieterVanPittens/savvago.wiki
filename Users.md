@@ -6,12 +6,19 @@
 * 4 = Admin
 
 
-Anonymous can
-* register
-* see public content
-Student can
-* enroll to courses and learn
-Teacher can
-* manage courses
-Admin can
-* manage users
+Anonymous
+* can register
+* can see public content
+
+Student
+* can enroll to courses and learn
+* includes Anonymous
+
+Teacher
+* can manage courses
+* includes Student and Anonymous
+
+Admin
+* can manage users
+* includes Teacher, Student and Anonymous -> after a fresh installation the admin can directly start creating content without creating additional users
+
