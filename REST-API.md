@@ -1,4 +1,3 @@
-# REST API
 savvago provides a REST API for all kinds of clients and use cases
 
 ## Documentation
